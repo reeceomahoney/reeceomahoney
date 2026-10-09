@@ -20,19 +20,15 @@ export function PublicationList() {
         const page = pub.page === false ? null : `/publications/${pub.slug}`;
         return (
           <li key={pub.slug} className="flex gap-4">
-            {page ? (
-              <Link href={page} className="mt-1 shrink-0">
-                <Image
-                  src={`${page}/thumb.gif`}
-                  alt=""
-                  width={120}
-                  height={68}
-                  className="w-[96px] rounded-sm sm:w-[120px]"
-                />
-              </Link>
-            ) : (
-              <div className="w-[96px] shrink-0 sm:w-[120px]" />
-            )}
+            <Link href={page ?? pub.arxiv} className="mt-1 shrink-0">
+              <Image
+                src={`/publications/${pub.slug}/thumb.gif`}
+                alt=""
+                width={120}
+                height={68}
+                className="w-[96px] rounded-sm sm:w-[120px]"
+              />
+            </Link>
             <div>
               {page ? (
                 <Link href={page} className="font-bold text-fg">

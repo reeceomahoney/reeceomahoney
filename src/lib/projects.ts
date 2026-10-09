@@ -21,6 +21,13 @@ export const projects: Project[] = [
     image: "/projects/slurm-tools.png",
   },
   {
+    title: "tm",
+    description:
+      "A tmux sessionizer that also sets up my full terminal environment (tmux, Neovim, lazygit, fzf) on a fresh macOS or Linux machine",
+    href: "https://github.com/reeceomahoney/tm",
+    image: "/projects/tm.png",
+  },
+  {
     title: "Arxiv Library",
     description: "A web app for reading and organizing arXiv papers",
     href: "https://arxiv-library.vercel.app/",
