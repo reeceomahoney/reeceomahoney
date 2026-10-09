@@ -14,7 +14,7 @@ export default function Page() {
           Improving Trajectory Stitching with Flow Models
         </h1>
         <p className="mb-1">
-          Reece O&apos;Mahoney, Wanming Yu, Ioannis Havoutis
+          <strong>Reece O&apos;Mahoney</strong>, Wanming Yu, Ioannis Havoutis
         </p>
         <p>Oxford Robotics Institute, University of Oxford</p>
       </div>

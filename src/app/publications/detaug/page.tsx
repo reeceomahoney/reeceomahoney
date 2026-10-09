@@ -16,8 +16,9 @@ export default function Page() {
           Avoidance
         </h1>
         <p className="mb-1">
-          Reece O&apos;Mahoney<sup>1</sup>, Moritz Zoellner<sup>2</sup>, Ioannis
-          Havoutis<sup>1</sup>
+          <strong>Reece O&apos;Mahoney</strong>
+          <sup>1</sup>, Moritz Zoellner<sup>2</sup>, Ioannis Havoutis
+          <sup>1</sup>
         </p>
         <p>
           <sup>1</sup>Oxford Robotics Institute, University of Oxford

@@ -13,7 +13,9 @@ export default function Page() {
         <h1 className="mb-3 text-2xl font-bold md:text-3xl">
           DistAL: Distance-based Advantage Learning for VLA Fine-Tuning
         </h1>
-        <p className="mb-1">Reece O&apos;Mahoney, Ioannis Havoutis</p>
+        <p className="mb-1">
+          <strong>Reece O&apos;Mahoney</strong>, Ioannis Havoutis
+        </p>
         <p>Oxford Robotics Institute, University of Oxford</p>
       </div>
 

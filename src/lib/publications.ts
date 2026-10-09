@@ -4,10 +4,20 @@ export type Publication = {
   authors: string;
   venue: string;
   arxiv: string;
-  code: string;
+  code?: string;
+  page?: boolean;
 };
 
 export const publications: Publication[] = [
+  {
+    slug: "async_flow",
+    title:
+      "Reactive Real-Time Flow Policies via Asynchronous Distribution Alignment",
+    authors: "Moritz Zoellner, Reece O'Mahoney, Ioannis Havoutis, Rohan Paleja",
+    venue: "arXiv preprint, 2026",
+    arxiv: "https://arxiv.org/abs/2609.36540",
+    page: false,
+  },
   {
     slug: "detaug",
     title:

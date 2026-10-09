@@ -14,7 +14,8 @@ export default function Page() {
           Offline Adaptation of Quadruped Locomotion using Diffusion Models
         </h1>
         <p className="mb-1">
-          Reece O&apos;Mahoney, Alexander L. Mitchell, Wanming Yu, <br />
+          <strong>Reece O&apos;Mahoney</strong>, Alexander L. Mitchell, Wanming
+          Yu, <br />
           Ingmar Posner, Ioannis Havoutis
         </p>
         <p>Oxford Robotics Institute, University of Oxford</p>
