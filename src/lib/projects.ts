@@ -7,11 +7,11 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "LeRobot | Hugging Face",
+    title: "tm",
     description:
-      "Open-source contributor to Hugging Face's PyTorch library for robotics, with merged PRs across datasets, environments, and policy configuration",
-    href: "https://github.com/huggingface/lerobot/pulls?q=is%3Apr+author%3Areeceomahoney",
-    image: "/projects/lerobot.png",
+      "A tmux sessionizer that also sets up my full terminal environment (tmux, Neovim, lazygit, fzf) on a fresh macOS or Linux machine",
+    href: "https://github.com/reeceomahoney/tm",
+    image: "/projects/tm.png",
   },
   {
     title: "SLURM Tools",
@@ -21,11 +21,11 @@ export const projects: Project[] = [
     image: "/projects/slurm-tools.png",
   },
   {
-    title: "tm",
+    title: "LeRobot | Hugging Face",
     description:
-      "A tmux sessionizer that also sets up my full terminal environment (tmux, Neovim, lazygit, fzf) on a fresh macOS or Linux machine",
-    href: "https://github.com/reeceomahoney/tm",
-    image: "/projects/tm.png",
+      "Open-source contributor to Hugging Face's PyTorch library for robotics, with merged PRs across datasets, environments, and policy configuration",
+    href: "https://github.com/huggingface/lerobot/pulls?q=is%3Apr+author%3Areeceomahoney",
+    image: "/projects/lerobot.png",
   },
   {
     title: "Arxiv Library",
